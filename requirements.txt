@@ -1,0 +1,12 @@
+streamlit>=1.36.0
+pandas>=2.1.0
+# We are using a flexible version of numpy/scikit-learn
+# to let the cloud environment pick a pre-built wheel:
+numpy>=1.26
+scikit-learn>=1.4.0
+joblib>=1.3.2
+plotly>=5.17.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+huggingface-hub==0.20.0
+pyshark>=0.4.3
